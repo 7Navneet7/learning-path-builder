@@ -15,6 +15,8 @@ class Settings:
 
     YOUTUBE_API_KEY: str = os.getenv("YOUTUBE_API_KEY", "")
 
+    GOOGLE_CSE_CX: str = os.getenv("GOOGLE_CSE_CX", "")
+
     BACKEND_URL: str = os.getenv("BACKEND_URL", "http://localhost:8000")
 
     MAX_GRAPH_NODES: int = int(os.getenv("MAX_GRAPH_NODES", "25"))
